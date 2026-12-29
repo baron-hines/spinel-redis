@@ -1,0 +1,8 @@
+// Spinel, redis-server and the redis gem, for VS Code's Dev Containers,
+// Codespaces or Coder. The tests start their own Redis.
+{
+  "name": "spinel-redis",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "dev",
+  "runArgs": ["--init", "--memory=4g"]
+}

@@ -218,6 +218,11 @@ The live lanes start their own `redis-server` on private ports (no
 persistence, shut down after) and carry committed `.expected` snapshots;
 they need `redis-server`/`redis-cli` on PATH.
 
+`.devcontainer/` has everything both commands need: Spinel at the commit
+Roundhouse pins, Redis 7.4 and the redis gem. Open the repo in VS Code
+(Dev Containers: Reopen in Container), Codespaces or Coder. The first
+build compiles Spinel.
+
 `oracle/run.sh` is the second conformance axis: each `oracle/*.rb` is a
 twin of a snapshot-gated flow, run under CRuby against the *real*
 redis-rb gem (no `-I`, so `require "redis"` resolves to the gem), and
